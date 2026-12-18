@@ -1,0 +1,35 @@
+{
+  "initial_rows": 4000000,
+  "final_rows": 3997239,
+  "rows_removed_total": 2761,
+  "unique_consumers_after_cleaning": 115,
+  "date_range": {
+    "min_timestamp": "2011-12-06 13:00:00",
+    "max_timestamp": "2014-02-28 00:00:00"
+  },
+  "decisions": {
+    "dropped_missing_consumer_id": 0,
+    "dropped_invalid_timestamps": 0,
+    "unparseable_or_null_readings_detected": 114,
+    "negative_readings_nullified": 0,
+    "exact_duplicates_removed": 2761,
+    "conflicting_key_duplicates_removed": 0,
+    "expected_interval_minutes": 30.0,
+    "irregular_intervals_detected": 768,
+    "gaps_longer_than_expected": 540,
+    "intervals_shorter_than_expected": 228,
+    "impute_short_gaps_enabled": false,
+    "imputed_readings_count": 0,
+    "remaining_missing_readings": 114
+  },
+  "outlier_inspection": {
+    "outliers_removed": 0,
+    "policy": "Extreme positive readings are preserved intentionally as candidate anomalies.",
+    "iqr_upper_threshold": 0.5485,
+    "above_iqr_upper_count": 377796,
+    "p99_9_threshold": 3.369,
+    "above_p99_9_count": 3997,
+    "max_preserved_kwh": 7.567,
+    "zero_readings_preserved": 112593
+  }
+}

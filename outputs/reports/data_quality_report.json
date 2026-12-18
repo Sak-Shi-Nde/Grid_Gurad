@@ -1,0 +1,82 @@
+{
+  "row_count": 4000000,
+  "column_count": 4,
+  "columns": [
+    "consumer_id",
+    "tariff_type",
+    "timestamp",
+    "consumption_kwh"
+  ],
+  "dtypes": {
+    "consumer_id": "string",
+    "tariff_type": "string",
+    "timestamp": "str",
+    "consumption_kwh": "str"
+  },
+  "column_descriptions": {
+    "consumer_id": "Unique anonymized smart-meter / household identifier (e.g., LCLid such as MAC000002).",
+    "tariff_type": "Optional electricity tariff plan: 'Std' (standard flat rate) or 'ToU' (dynamic Time-of-Use pricing trial).",
+    "timestamp": "Measurement timestamp indicating the end of each recording interval (half-hourly in the Low Carbon London dataset).",
+    "consumption_kwh": "Electricity consumed during the preceding measurement interval, measured in kilowatt-hours (kWh)."
+  },
+  "unique_consumers": 115,
+  "tariff_breakdown": {
+    "Std": 3000000,
+    "ToU": 1000000
+  },
+  "date_range": {
+    "min_timestamp": "2011-12-06 13:00:00",
+    "max_timestamp": "2014-02-28 00:00:00",
+    "invalid_timestamps": 0,
+    "span_days": 814
+  },
+  "missing_values": {
+    "consumer_id": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "tariff_type": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "timestamp": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "consumption_kwh": {
+      "missing_count": 114,
+      "missing_pct": 0.0029
+    }
+  },
+  "duplicates": {
+    "exact_duplicate_rows": 2761,
+    "duplicate_consumer_timestamp_keys": 2761
+  },
+  "reading_validity": {
+    "sentinel_null_strings": 114,
+    "non_numeric_unparseable": 0,
+    "negative_readings": 0,
+    "zero_readings": 112664,
+    "zero_readings_pct": 2.8167
+  },
+  "consumption_stats": {
+    "count_valid": 3999886,
+    "mean": 0.232644,
+    "std": 0.339543,
+    "min": 0.0,
+    "median": 0.128,
+    "max": 7.567,
+    "skewness": 4.7818,
+    "percentiles": {
+      "0.0": 0.0,
+      "0.01": 0.0,
+      "0.05": 0.014,
+      "0.25": 0.061,
+      "0.5": 0.128,
+      "0.75": 0.256,
+      "0.95": 0.823,
+      "0.99": 1.674,
+      "1.0": 7.567
+    }
+  }
+}

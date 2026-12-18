@@ -1,0 +1,57 @@
+# Python / Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Secrets & Local Config
+.env
+.env.*
+*.pem
+*.key
+kaggle.json
+.streamlit/secrets.toml
+
+# Large Datasets & Generated Artifacts (keep directory structure via .gitkeep)
+data/raw/*.csv
+data/raw/*.zip
+data/raw/*.parquet
+data/raw/*.xlsx
+data/processed/*.csv
+data/processed/*.parquet
+data/synthetic/*.csv
+data/synthetic/*.parquet
+
+# Saved Binary Models (re-generated via pipeline)
+models/*.joblib
+models/*.pkl
+
+# Generated Outputs
+outputs/figures/*.png
+outputs/figures/*.html
+outputs/reports/*.csv
+outputs/reports/*.pdf
+outputs/results/*.csv
+outputs/results/*.json
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

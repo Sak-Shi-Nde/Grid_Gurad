@@ -1,0 +1,12 @@
+{
+  "figures_saved": 12,
+  "consumer_count": 115,
+  "mean_daily_kwh_across_consumers": 11.069,
+  "median_daily_kwh_across_consumers": 8.782,
+  "peak_hour_weekday": 19,
+  "peak_season": "Winter",
+  "trough_season": "Summer",
+  "sudden_change_events": 839,
+  "top_cv_consumer": "MAC000037",
+  "top_cv_value": 2.775
+}
